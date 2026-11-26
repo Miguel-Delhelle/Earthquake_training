@@ -1,44 +1,67 @@
-Environnements virtuels Python
+# ==========================================
+# Jupyter Notebook & IPython
+# ==========================================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+.ipython/
+profile_default/
+ipython_config.py
 
+# ==========================================
+# Environnements virtuels Python
+# ==========================================
 .venv/
 venv/
 env/
 ENV/
+.conda/
+conda-meta/
 
-Cache et fichiers compilés Python
-
-pycache/
+# ==========================================
+# Cache & Compilation Python
+# ==========================================
+__pycache__/
 *.py[cod]
 *$py.class
+*.so
+.Python
+build/
+dist/
 *.egg-info/
+.eggs/
 .pytest_cache/
 .mypy_cache/
+.ruff_cache/
 
-Jupyter Notebook
-
-.ipynb_checkpoints/
-/.ipynb_checkpoints/
-
-Archives et gros fichiers de données (ex: exports Phyphox compressés)
-
-dataset/*.zip
-*.zip
-*.tar.gz
-
-Variables d'environnement et secrets
-
+# ==========================================
+# Secrets, Variables d'environnement & Bases locales
+# ==========================================
 .env
-.env.local
+.env.*
+*.sqlite
+*.sqlite3
+*.db
 
-Éditeurs / IDE
+# ==========================================
+# Données lourdes & Artefacts (décommenter si besoin)
+# ==========================================
+# *.csv
+# *.parquet
+# *.h5
+# *.hdf5
+# *.pkl
+# *.pickle
+# *.mseed
+# *.sac
+# data/
 
+# ==========================================
+# Éditeurs & Système (Linux / macOS / VS Code)
+# ==========================================
 .vscode/
 .idea/
 *.swp
 *.swo
 *~
-
-Fichiers système
-
 .DS_Store
 Thumbs.db
