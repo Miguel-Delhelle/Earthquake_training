@@ -1,0 +1,15 @@
+jupyterlab
+notebook
+ipykernel
+nbstripout
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+requests
+folium
+obspy
+ipywidgets
+widgetsnbextension
+jupyterlab_widgets
